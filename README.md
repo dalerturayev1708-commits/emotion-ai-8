@@ -1,7 +1,8 @@
 # EMOTION AI 8 — Real-Time Facial Expression Recognition
 
-A complete AI application that learns **8 facial expressions from our own photographs** and recognises
-them live from a webcam. It contains a dataset validator, a leakage-free data splitter, three CNN
+A complete AI application that learns **8 facial expressions** from photographs and recognises them live
+from a webcam. The included model was trained on the public **FER-2013** dataset (7 of the 8 classes; *Sigma*
+needs photos of its own) and reaches **69.5 % test accuracy**. It contains a dataset validator, a leakage-free data splitter, three CNN
 architectures (trained and compared on the same split), a full evaluation suite, real-time webcam
 inference, and a dashboard with a presentation mode.
 
@@ -18,6 +19,17 @@ inference, and a dashboard with a presentation mode.
 
 > **Important.** The system estimates which facial *expression* is visible. Facial expressions are not a
 > reliable indicator of what a person actually feels. All percentages are model estimates.
+
+## Ishga tushirish (Windows)
+
+1. [Python 3.10–3.13](https://www.python.org/downloads/) o'rnating (o'rnatishda **"Add python.exe to PATH"** belgisini qo'ying).
+2. Loyihani yuklab oling: yashil **Code → Download ZIP** tugmasi, keyin arxivni oching
+   (yoki `git clone https://github.com/dalerturayev1708-commits/emotion-ai-8.git`).
+3. **`start_backend.bat`** ni ikki marta bosing. Birinchi safar u kerakli hamma narsani o'zi o'rnatadi
+   (5–15 daqiqa, internet kerak), keyin sayt brauzerda o'zi ochiladi: <http://localhost:8000>.
+4. **Live Detection → START CAMERA** ni bosing va kameraga ruxsat bering.
+
+Keyingi safarlar ham faqat `start_backend.bat` (bir necha soniya). To'xtatish uchun uning qora oynasini yoping.
 
 ---
 
@@ -145,11 +157,15 @@ Check the dataset from the terminal (inside `backend/`):
 The repository already contains the trained model (`backend/models/best_emotion_model.keras`, test accuracy 69.5 %),
 the BlazeFace face detector and all reactions, so no training is needed to use the app:
 
+Double-click **`start_backend.bat`**. On the first run it finds Python 3.10–3.13, creates `.venv`, installs
+`requirements.txt` and then starts the server and opens <http://localhost:8000>; later runs start in seconds.
+The built dashboard (`frontend/dist`) is in the repository, so Node.js is only needed to change the frontend.
+Set `EMOTION_PORT` to use another port. Manual equivalent:
+
 ```powershell
 python -m venv .venv
 .venv\Scripts\python -m pip install -r requirements.txt
-cd frontend; npm install; npm run build; cd ..
-start_backend.bat            # then open http://localhost:8000
+cd backend; ..\.venv\Scripts\python -m uvicorn main:app --port 8000
 ```
 
 The training photos are **not** in the repository. To train again, put a dataset into `dataset/` (section 3).
@@ -249,7 +265,8 @@ cd backend
 ..\.venv\Scripts\python -m uvicorn main:app --host 127.0.0.1 --port 8000
 ```
 
-On Windows you can also double-click `start_backend.bat` (and `start_frontend.bat` for the dashboard).
+On Windows you can also double-click `start_backend.bat` (it also sets everything up on the first run) and
+`start_frontend.bat` for the development dashboard.
 API docs: <http://127.0.0.1:8000/docs>. The backend starts without a dataset or model and reports what
 is missing.
 
