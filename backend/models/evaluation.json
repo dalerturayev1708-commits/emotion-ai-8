@@ -1,0 +1,179 @@
+{
+  "evaluated_at": "2026-12-17T14:33:33+00:00",
+  "evaluated_on": "test",
+  "class_names": [
+    "angry",
+    "neutral",
+    "sad",
+    "happy",
+    "sigma",
+    "disgust",
+    "fear",
+    "surprise"
+  ],
+  "temperature": 0.7859,
+  "calibration": {
+    "temperature": 0.7859,
+    "fitted_on": "validation",
+    "ece_before": 0.0517,
+    "ece_after": 0.0375,
+    "nll_before": 0.8806,
+    "nll_after": 0.8583
+  },
+  "validation_accuracy": 0.7067,
+  "metrics": {
+    "accuracy": 0.6954,
+    "top2_accuracy": 0.8613,
+    "classes_evaluated": [
+      "angry",
+      "neutral",
+      "sad",
+      "happy",
+      "disgust",
+      "fear",
+      "surprise"
+    ],
+    "macro": {
+      "precision": 0.6867,
+      "recall": 0.638,
+      "f1": 0.6531
+    },
+    "weighted": {
+      "precision": 0.6948,
+      "recall": 0.6954,
+      "f1": 0.6927
+    },
+    "per_class": [
+      {
+        "key": "angry",
+        "precision": 0.629,
+        "recall": 0.6212,
+        "f1": 0.6251
+      },
+      {
+        "key": "neutral",
+        "precision": 0.6193,
+        "recall": 0.7335,
+        "f1": 0.6716
+      },
+      {
+        "key": "sad",
+        "precision": 0.5838,
+        "recall": 0.5843,
+        "f1": 0.5841
+      },
+      {
+        "key": "happy",
+        "precision": 0.8954,
+        "recall": 0.8965,
+        "f1": 0.896
+      },
+      {
+        "key": "sigma",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "key": "disgust",
+        "precision": 0.7381,
+        "recall": 0.3924,
+        "f1": 0.5124
+      },
+      {
+        "key": "fear",
+        "precision": 0.5846,
+        "recall": 0.4685,
+        "f1": 0.5202
+      },
+      {
+        "key": "surprise",
+        "precision": 0.7563,
+        "recall": 0.7694,
+        "f1": 0.7628
+      }
+    ],
+    "confusion_matrix_normalized": [
+      [
+        0.6212,
+        0.1048,
+        0.1398,
+        0.0271,
+        0.0,
+        0.009,
+        0.0846,
+        0.0135
+      ],
+      [
+        0.0431,
+        0.7335,
+        0.1176,
+        0.0499,
+        0.0,
+        0.0008,
+        0.0398,
+        0.0152
+      ],
+      [
+        0.091,
+        0.1937,
+        0.5843,
+        0.0309,
+        0.0,
+        0.0008,
+        0.0876,
+        0.0117
+      ],
+      [
+        0.0099,
+        0.0485,
+        0.0146,
+        0.8965,
+        0.0,
+        0.0,
+        0.0135,
+        0.017
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.3671,
+        0.0,
+        0.1392,
+        0.0253,
+        0.0,
+        0.3924,
+        0.0633,
+        0.0127
+      ],
+      [
+        0.1074,
+        0.115,
+        0.205,
+        0.0271,
+        0.0,
+        0.0011,
+        0.4685,
+        0.0759
+      ],
+      [
+        0.0344,
+        0.0327,
+        0.0189,
+        0.0551,
+        0.0,
+        0.0,
+        0.0895,
+        0.7694
+      ]
+    ]
+  }
+}

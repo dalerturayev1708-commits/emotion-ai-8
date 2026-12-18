@@ -1,0 +1,78 @@
+{
+  "run_id": "20261217-193136_ensemble48",
+  "promoted_at": "2026-12-17T14:33:34+00:00",
+  "architecture": "ensemble48",
+  "architecture_label": "VGG-48 + ResNet-48 (GPU, from scratch)",
+  "image_size": 96,
+  "face_crop": true,
+  "face_margin": 0.25,
+  "live_face_margin": 0.17,
+  "color_mode": "grayscale",
+  "trained_classes": [
+    "angry",
+    "neutral",
+    "sad",
+    "happy",
+    "disgust",
+    "fear",
+    "surprise"
+  ],
+  "temperature": 0.7859,
+  "classes": [
+    {
+      "key": "angry",
+      "en": "Angry",
+      "uz": "Jahldor",
+      "color": "#eb6263"
+    },
+    {
+      "key": "neutral",
+      "en": "Neutral",
+      "uz": "Neytral",
+      "color": "#00a888"
+    },
+    {
+      "key": "sad",
+      "en": "Sad",
+      "uz": "Xafa",
+      "color": "#338ced"
+    },
+    {
+      "key": "happy",
+      "en": "Happy",
+      "uz": "Xursand",
+      "color": "#d28e05"
+    },
+    {
+      "key": "sigma",
+      "en": "Sigma",
+      "uz": "Sigma",
+      "color": "#e24d8b"
+    },
+    {
+      "key": "disgust",
+      "en": "Disgust",
+      "uz": "Nafrat",
+      "color": "#0aac23"
+    },
+    {
+      "key": "fear",
+      "en": "Fear",
+      "uz": "Qo'rquv",
+      "color": "#9887ef"
+    },
+    {
+      "key": "surprise",
+      "en": "Surprise",
+      "uz": "Hayrat",
+      "color": "#e76624"
+    }
+  ],
+  "params": 21186513,
+  "trained_at": "2026-12-17T14:33:33+00:00",
+  "epochs_trained": 60,
+  "best_val_accuracy": 0.7067,
+  "test_accuracy": 0.6954,
+  "test_macro_f1": 0.6531,
+  "evaluated_on": "test"
+}

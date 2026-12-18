@@ -1,0 +1,13 @@
+# EMOTION AI 8 — backend dependencies (CPU-only friendly)
+# Install:  python -m venv .venv  &&  .venv\Scripts\activate  &&  pip install -r requirements.txt
+tensorflow>=2.20
+mediapipe>=0.10.14
+opencv-contrib-python>=4.9
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+numpy>=1.26
+pandas>=2.1
+scikit-learn>=1.4
+scipy>=1.11
+pillow>=10.2

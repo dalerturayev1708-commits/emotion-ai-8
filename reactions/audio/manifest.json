@@ -1,0 +1,289 @@
+{
+  "engine": "Meta MMS-TTS (VITS), offline pre-generated",
+  "model": "facebook/mms-tts-uzb-script_cyrillic",
+  "language": "uz (O'zbek, read from Cyrillic transliteration)",
+  "license": "CC-BY-NC-4.0 (non-commercial use)",
+  "generated": "2026-12-16T17:50:17",
+  "items": {
+    "5d8a41abe9": {
+      "class": "happy",
+      "text": "Voy, bugun kayfiyat TOP darajada!",
+      "spoken": "вой, бугун кайфият топ даражада!",
+      "file": "happy_5d8a41abe9.wav",
+      "duration": 3.02
+    },
+    "ecf5417c39": {
+      "class": "happy",
+      "text": "Bu tabassumga hatto server ham qoyil qoldi!",
+      "spoken": "бу табассумга ҳатто сервер ҳам қойил қолди!",
+      "file": "happy_ecf5417c39.wav",
+      "duration": 4.35
+    },
+    "6781e937a9": {
+      "class": "happy",
+      "text": "Tabassum aniqlandi! Protsessor ham quvonib ketdi.",
+      "spoken": "табассум аниқланди! протсессор ҳам қувониб кетди.",
+      "file": "happy_6781e937a9.wav",
+      "duration": 4.08
+    },
+    "a972e1d5b6": {
+      "class": "happy",
+      "text": "Shu tabassum bilan butun xonani yoritib yubordingiz!",
+      "spoken": "шу табассум билан бутун хонани ёритиб юбордингиз!",
+      "file": "happy_a972e1d5b6.wav",
+      "duration": 3.63
+    },
+    "bee872d3c8": {
+      "class": "happy",
+      "text": "Tabassum darajasi: maksimal! Shunday davom eting!",
+      "spoken": "табассум даражаси: максимал! шундай давом этинг!",
+      "file": "happy_bee872d3c8.wav",
+      "duration": 4.53
+    },
+    "72a2babb85": {
+      "class": "angry",
+      "text": "Tinchlan, boss! Kompyuterni aybdor qilmaylik!",
+      "spoken": "тинчлан, бос! компютерни айбдор қилмайлик!",
+      "file": "angry_72a2babb85.wav",
+      "duration": 2.43
+    },
+    "2c7b7fe5c4": {
+      "class": "angry",
+      "text": "Qoshlar juda jiddiy. Bir piyola choy ichib olamizmi?",
+      "spoken": "қошлар жуда жиддий. бир пиёла чой ичиб оламизми?",
+      "file": "angry_2c7b7fe5c4.wav",
+      "duration": 3.81
+    },
+    "5743fd308d": {
+      "class": "angry",
+      "text": "Diqqat! Jiddiy rejim yoqildi. Chuqur nafas olamiz!",
+      "spoken": "диққат! жиддий режим ёқилди. чуқур нафас оламиз!",
+      "file": "angry_5743fd308d.wav",
+      "duration": 4.48
+    },
+    "814db2e4c9": {
+      "class": "angry",
+      "text": "Men shunchaki dasturman, iltimos, meni o'chirib qo'ymang!",
+      "spoken": "мен шунчаки дастурман, илтимос, мени ўчириб қўйманг!",
+      "file": "angry_814db2e4c9.wav",
+      "duration": 3.86
+    },
+    "c977351274": {
+      "class": "angry",
+      "text": "Bu nigohdan hatto antivirus ham qo'rqib ketdi!",
+      "spoken": "бу нигоҳдан ҳатто антивирус ҳам қўрқиб кетди!",
+      "file": "angry_c977351274.wav",
+      "duration": 3.97
+    },
+    "a03b9b1b54": {
+      "class": "sad",
+      "text": "Xafa bo'lma, bugun hali ko'p yaxshi narsalar bo'ladi!",
+      "spoken": "хафа бўлма, бугун ҳали кўп яхши нарсалар бўлади!",
+      "file": "sad_a03b9b1b54.wav",
+      "duration": 3.79
+    },
+    "b5e1ac14a5": {
+      "class": "sad",
+      "text": "Yuz ifodasi biroz ma'yus. Sizga virtual quchoq yuboraman!",
+      "spoken": "юз ифодаси бироз маъюс. сизга виртуал қучоқ юбораман!",
+      "file": "sad_b5e1ac14a5.wav",
+      "duration": 4.22
+    },
+    "8a8bc28b26": {
+      "class": "sad",
+      "text": "Bulutlar o'tib ketadi, quyosh baribir chiqadi!",
+      "spoken": "булутлар ўтиб кетади, қуёш барибир чиқади!",
+      "file": "sad_8a8bc28b26.wav",
+      "duration": 3.97
+    },
+    "d825ba0f59": {
+      "class": "sad",
+      "text": "Bitta tabassum qiling, men ham kutib turibman.",
+      "spoken": "битта табассум қилинг, мен ҳам кутиб турибман.",
+      "file": "sad_d825ba0f59.wav",
+      "duration": 2.59
+    },
+    "b908ea8e9a": {
+      "class": "sad",
+      "text": "Hammasi joyida bo'ladi. Men sizga ishonaman!",
+      "spoken": "ҳаммаси жойида бўлади. мен сизга ишонаман!",
+      "file": "sad_b908ea8e9a.wav",
+      "duration": 4.0
+    },
+    "96a518a8f9": {
+      "class": "neutral",
+      "text": "System idle. Kayfiyat kutish rejimida!",
+      "spoken": "систем айдл. кайфият кутиш режимида!",
+      "file": "neutral_96a518a8f9.wav",
+      "duration": 3.14
+    },
+    "f3e8eb09e4": {
+      "class": "neutral",
+      "text": "Yuz ifodasi neytral. Haqiqiy pokerchi uslubi!",
+      "spoken": "юз ифодаси нейтрал. ҳақиқий покерчи услуби!",
+      "file": "neutral_f3e8eb09e4.wav",
+      "duration": 3.9
+    },
+    "72c723f2c5": {
+      "class": "neutral",
+      "text": "Hech qanday signal yo'q. Juda professional ko'rinish!",
+      "spoken": "ҳеч қандай сигнал йўқ. жуда профессионал кўриниш!",
+      "file": "neutral_72c723f2c5.wav",
+      "duration": 4.37
+    },
+    "f33521f520": {
+      "class": "neutral",
+      "text": "Neytral rejim. Keyingi harakatingizni kutyapman.",
+      "spoken": "нейтрал режим. кейинги ҳаракатингизни кутяпман.",
+      "file": "neutral_f33521f520.wav",
+      "duration": 3.15
+    },
+    "7317b73281": {
+      "class": "neutral",
+      "text": "Sokinlik ham bir san'at!",
+      "spoken": "сокинлик ҳам бир санъат!",
+      "file": "neutral_7317b73281.wav",
+      "duration": 2.48
+    },
+    "049033d0b2": {
+      "class": "sigma",
+      "text": "Sigma mode activated. Gap kam, charisma ko'p!",
+      "spoken": "сигма мод активейтед. гап кам, харизма кўп!",
+      "file": "sigma_049033d0b2.wav",
+      "duration": 4.67
+    },
+    "3ddbf3384f": {
+      "class": "sigma",
+      "text": "Bu nigoh haqiqiy sigma uslubi. Hurmat!",
+      "spoken": "бу нигоҳ ҳақиқий сигма услуби. ҳурмат!",
+      "file": "sigma_3ddbf3384f.wav",
+      "duration": 3.92
+    },
+    "04bbef8b90": {
+      "class": "sigma",
+      "text": "Sigma aniqlandi. Qoidalarni siz yozasiz!",
+      "spoken": "сигма аниқланди. қоидаларни сиз ёзасиз!",
+      "file": "sigma_04bbef8b90.wav",
+      "duration": 3.34
+    },
+    "67070adc15": {
+      "class": "sigma",
+      "text": "Jim, sokin, lekin ta'sirli. Sigma darajasi yuqori!",
+      "spoken": "жим, сокин, лекин таъсирли. сигма даражаси юқори!",
+      "file": "sigma_67070adc15.wav",
+      "duration": 5.15
+    },
+    "b6e16c5ac6": {
+      "class": "sigma",
+      "text": "Faqat qora ko'zoynak yetishmayapti, qolgani joyida!",
+      "spoken": "фақат қора кўзойнак етишмаяпти, қолгани жойида!",
+      "file": "sigma_b6e16c5ac6.wav",
+      "duration": 4.02
+    },
+    "c00f8db307": {
+      "class": "disgust",
+      "text": "Bu nima bo'ldi? Hatto AI ham hayron!",
+      "spoken": "бу нима бўлди? ҳатто эй-ай ҳам ҳайрон!",
+      "file": "disgust_c00f8db307.wav",
+      "duration": 3.38
+    },
+    "be05d0ad98": {
+      "class": "disgust",
+      "text": "Kimdir limon yeb qo'ydimi?",
+      "spoken": "кимдир лимон еб қўйдими?",
+      "file": "disgust_be05d0ad98.wav",
+      "duration": 1.71
+    },
+    "0526ef0fd4": {
+      "class": "disgust",
+      "text": "Bu ifoda aytyapti: men buni buyurtma qilmaganman!",
+      "spoken": "бу ифода айтяпти: мен буни буюртма қилмаганман!",
+      "file": "disgust_0526ef0fd4.wav",
+      "duration": 4.37
+    },
+    "5328f3f1bc": {
+      "class": "disgust",
+      "text": "Hmm, bu yuz ifodasi bilan taomlarni baholash mumkin!",
+      "spoken": "ҳмм, бу юз ифодаси билан таомларни баҳолаш мумкин!",
+      "file": "disgust_5328f3f1bc.wav",
+      "duration": 3.22
+    },
+    "015e1c8256": {
+      "class": "disgust",
+      "text": "Eski kodni ko'rgan dasturchidek reaksiya!",
+      "spoken": "эски кодни кўрган дастурчидек реаксия!",
+      "file": "disgust_015e1c8256.wav",
+      "duration": 3.39
+    },
+    "d45e4fb585": {
+      "class": "fear",
+      "text": "Xavotir olma, bu faqat AI, imtihon emas!",
+      "spoken": "хавотир олма, бу фақат эй-ай, имтиҳон эмас!",
+      "file": "fear_d45e4fb585.wav",
+      "duration": 4.61
+    },
+    "6e7a0f9aa1": {
+      "class": "fear",
+      "text": "Qo'rqmang, men faqat yuz ifodasini taxmin qilaman!",
+      "spoken": "қўрқманг, мен фақат юз ифодасини тахмин қиламан!",
+      "file": "fear_6e7a0f9aa1.wav",
+      "duration": 3.06
+    },
+    "a627450ff7": {
+      "class": "fear",
+      "text": "Hech qanday xavf yo'q. Faqat siz, men va kamera.",
+      "spoken": "ҳеч қандай хавф йўқ. фақат сиз, мен ва камера.",
+      "file": "fear_a627450ff7.wav",
+      "duration": 3.74
+    },
+    "ec18d0e7a3": {
+      "class": "fear",
+      "text": "Ko'zlar katta-katta! Ortingizda hech kim yo'q, ishonavering!",
+      "spoken": "кўзлар катта-катта! ортингизда ҳеч ким йўқ, ишонаверинг!",
+      "file": "fear_ec18d0e7a3.wav",
+      "duration": 5.2
+    },
+    "e315c2869e": {
+      "class": "fear",
+      "text": "Tinch, tinch! Bu dastur tishlamaydi.",
+      "spoken": "тинч, тинч! бу дастур тишламайди.",
+      "file": "fear_e315c2869e.wav",
+      "duration": 2.85
+    },
+    "28e2e968e8": {
+      "class": "surprise",
+      "text": "Ohooo! Bunday twist kutmagandim!",
+      "spoken": "оҳооо! бундай твист кутмагандим!",
+      "file": "surprise_28e2e968e8.wav",
+      "duration": 2.58
+    },
+    "9f95b4c35f": {
+      "class": "surprise",
+      "text": "Voy! Nima bo'ldi? Men ham hayratdaman!",
+      "spoken": "вой! нима бўлди? мен ҳам ҳайратдаман!",
+      "file": "surprise_9f95b4c35f.wav",
+      "duration": 3.09
+    },
+    "a7b0bf68d3": {
+      "class": "surprise",
+      "text": "Hayrat aniqlandi! Kutilmagan burilish!",
+      "spoken": "ҳайрат аниқланди! кутилмаган бурилиш!",
+      "file": "surprise_a7b0bf68d3.wav",
+      "duration": 2.59
+    },
+    "f573717342": {
+      "class": "surprise",
+      "text": "Og'iz ochiq, ko'zlar katta. Klassik hayrat!",
+      "spoken": "оғиз очиқ, кўзлар катта. классик ҳайрат!",
+      "file": "surprise_f573717342.wav",
+      "duration": 2.78
+    },
+    "a878de5625": {
+      "class": "surprise",
+      "text": "Vau! Bu yangilikni hammaga aytish kerak!",
+      "spoken": "вау! бу янгиликни ҳаммага айтиш керак!",
+      "file": "surprise_a878de5625.wav",
+      "duration": 3.1
+    }
+  }
+}

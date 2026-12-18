@@ -1,0 +1,5 @@
+﻿# Optional - only for regenerating the Uzbek voice files (reactions/tools/generate_voice.py).
+# Install torch first from the CPU index:  pip install torch --index-url https://download.pytorch.org/whl/cpu
+transformers>=4.40
+scipy
+numpy

@@ -1,0 +1,59 @@
+{
+  "_note": "EMOTION BOT reaction lines (Uzbek). Friendly jokes about the visible facial expression - the bot never claims to know how someone really feels. After editing, re-generate the voice files: see README (section 'AI Mood Reactions').",
+  "happy": [
+    "Voy, bugun kayfiyat TOP darajada!",
+    "Bu tabassumga hatto server ham qoyil qoldi!",
+    "Tabassum aniqlandi! Protsessor ham quvonib ketdi.",
+    "Shu tabassum bilan butun xonani yoritib yubordingiz!",
+    "Tabassum darajasi: maksimal! Shunday davom eting!"
+  ],
+  "angry": [
+    "Tinchlan, boss! Kompyuterni aybdor qilmaylik!",
+    "Qoshlar juda jiddiy. Bir piyola choy ichib olamizmi?",
+    "Diqqat! Jiddiy rejim yoqildi. Chuqur nafas olamiz!",
+    "Men shunchaki dasturman, iltimos, meni o'chirib qo'ymang!",
+    "Bu nigohdan hatto antivirus ham qo'rqib ketdi!"
+  ],
+  "sad": [
+    "Xafa bo'lma, bugun hali ko'p yaxshi narsalar bo'ladi!",
+    "Yuz ifodasi biroz ma'yus. Sizga virtual quchoq yuboraman!",
+    "Bulutlar o'tib ketadi, quyosh baribir chiqadi!",
+    "Bitta tabassum qiling, men ham kutib turibman.",
+    "Hammasi joyida bo'ladi. Men sizga ishonaman!"
+  ],
+  "neutral": [
+    "System idle. Kayfiyat kutish rejimida!",
+    "Yuz ifodasi neytral. Haqiqiy pokerchi uslubi!",
+    "Hech qanday signal yo'q. Juda professional ko'rinish!",
+    "Neytral rejim. Keyingi harakatingizni kutyapman.",
+    "Sokinlik ham bir san'at!"
+  ],
+  "sigma": [
+    "Sigma mode activated. Gap kam, charisma ko'p!",
+    "Bu nigoh haqiqiy sigma uslubi. Hurmat!",
+    "Sigma aniqlandi. Qoidalarni siz yozasiz!",
+    "Jim, sokin, lekin ta'sirli. Sigma darajasi yuqori!",
+    "Faqat qora ko'zoynak yetishmayapti, qolgani joyida!"
+  ],
+  "disgust": [
+    "Bu nima bo'ldi? Hatto AI ham hayron!",
+    "Kimdir limon yeb qo'ydimi?",
+    "Bu ifoda aytyapti: men buni buyurtma qilmaganman!",
+    "Hmm, bu yuz ifodasi bilan taomlarni baholash mumkin!",
+    "Eski kodni ko'rgan dasturchidek reaksiya!"
+  ],
+  "fear": [
+    "Xavotir olma, bu faqat AI, imtihon emas!",
+    "Qo'rqmang, men faqat yuz ifodasini taxmin qilaman!",
+    "Hech qanday xavf yo'q. Faqat siz, men va kamera.",
+    "Ko'zlar katta-katta! Ortingizda hech kim yo'q, ishonavering!",
+    "Tinch, tinch! Bu dastur tishlamaydi."
+  ],
+  "surprise": [
+    "Ohooo! Bunday twist kutmagandim!",
+    "Voy! Nima bo'ldi? Men ham hayratdaman!",
+    "Hayrat aniqlandi! Kutilmagan burilish!",
+    "Og'iz ochiq, ko'zlar katta. Klassik hayrat!",
+    "Vau! Bu yangilikni hammaga aytish kerak!"
+  ]
+}
