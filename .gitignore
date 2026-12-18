@@ -20,7 +20,7 @@ dataset_rejected/
 
 # Frontend
 frontend/node_modules/
-frontend/dist/
+# frontend/dist/ is committed so that only Python is needed to run the app
 
 # OS / editors
 .DS_Store
